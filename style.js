@@ -4,7 +4,7 @@ let ul = document.querySelector("#Lists");
 let p = document.querySelector("#p");
 
 form.addEventListener("submit", (e) => {
-    e.preventDefault(); // refreshni to'xtatadi
+    e.preventDefault();
     let value  = input.value.trim()
 
       

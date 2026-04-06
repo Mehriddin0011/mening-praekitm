@@ -18,6 +18,8 @@ form {
     padding: 20px;
     border-radius: 10px;
     width: 320px;
+    height: 200px;
+    overflow-y: auto;
 }
 
 h1 {
